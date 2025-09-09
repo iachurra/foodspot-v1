@@ -1,0 +1,359 @@
+@import url('https://fonts.googleapis.com/css2?family=Story+Script&family=TASA+Explorer:wght@400..800&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'TASA Explorer', sans-serif;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 100px;
+    position: fixed;
+    left: 0;
+    right: 0;
+}
+
+.logo{
+    color: black;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 2.5em;
+}
+
+header .logo span{
+    color: rgb(255, 153, 0);
+}
+
+header .navigation{
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+header .navigation li a{
+    color: black;
+    text-decoration: none;
+    font-size: 1em;
+    font-weight: 300;
+}
+
+.banner{
+    width: 100%;
+    min-height: 100vh;
+    background: linear-gradient(rgba(0,0,0, 0.4),rgba(0,0,0,0.4)),url(https://images.pexels.com/photos/3184195/pexels-photo-3184195.jpeg);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-size: cover;
+}
+
+.content{
+    text-align: center;
+
+}
+
+.banner .content h2{
+    font-size: 3em;
+    color: white;
+}
+
+.banner .content p{
+    font-size: 1em;
+    color: white;
+}
+
+/* .bth would work for this. no need to tag everything if there is only one */
+.btn{
+    font-size: 1.5em;
+    color: white;
+    text-decoration: none;
+    background-color: rgb(255, 153, 0);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-top: 40px;
+    padding: 10px 3px;
+    display: inline-block;
+    width: 300px;
+    border-radius: 15px;
+}
+
+.about-section{
+    padding: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+
+.about-section img{
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.row{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.row .col50{
+    width: 48%;
+}
+
+.imgbx{
+    width: 100%;
+    min-height: 300px;
+}
+
+.imgbx img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display:block
+}
+
+.sticky{
+    background-color: white;
+    box-shadow: 0px 5px 20px grey;
+    padding: 25px;
+}
+
+.title-text{
+     color: rgb(255, 153, 0);
+     font-weight: 700;
+     font-size: 1.5em;
+}
+
+.title{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.menu-content{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top:40px;
+
+}
+
+.menu-content .box{
+    width: 340px;
+    border: 15px solid rgb(255, 255, 255);
+    box-shadow: 0px 5px 35px;
+    margin: 20px;
+}
+
+.menu-content .box .imgbx{
+    width: 100%;
+    height: 340px;
+    overflow: hidden;
+}
+
+.menu-content .box .imgbx img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.text{
+    text-align: center;
+    padding: 5px
+}
+
+.view-all{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 24px;
+    flex: 1 0 100%; 
+}
+
+.view-all .btn{
+    text-align: center;
+    display: inline-block;
+}
+
+.title h2{
+    padding: 20px;
+}
+
+.title p{
+    margin-top: 10px;
+}
+
+.expert{
+    padding: 80px;
+}
+
+.expert .menu-content .box{
+    width: 250px;
+}
+
+.white{
+    color: white;
+}
+
+.title-text span{
+    color: orange;
+}
+
+.white span{
+    color: orange;
+}
+
+.testimonial{
+    background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0,0,0, 0.4)), url(https://images.pexels.com/photos/1484516/pexels-photo-1484516.jpeg);
+    background-size: cover;
+    padding: 80px;
+}
+
+.title{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.testimonial .content .box{
+    width: 350px;
+    padding: 40px;
+    background: white;
+    padding: 28px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: black;
+    font-style: italic;
+    border-radius: 8px;
+}
+
+
+.testimonial .content .box .imgbx{
+    aspect-ratio: 1 / 1;
+    display: block;
+    margin: 0px auto 18px;
+    padding: 0;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+.testimonial .content .box .imgbx img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    object-position: center center;
+}
+
+.text h2{
+    color: rgb(255, 153, 0);
+    margin-top: 20px;
+    font-size: 1.5em;
+}
+
+.testimonial .content{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    justify-content: center;
+    align-items: stretch;
+}
+
+.testimonial .title{
+    margin-bottom: 32px;
+}
+
+.contactus {
+    background: url(https://images.pexels.com/photos/53588/tomatoes-vegetables-food-frisch-53588.jpeg);
+    background-size: cover;
+    padding: 80px;
+}
+
+.contactform{
+    padding: 75px 50px;
+    box-shadow: 0px 5px 15px grey;
+    max-width: 500px;
+    margin-top: 50px;
+}
+
+.contactform h3{
+    color: black;
+    font-size: 1.2em;
+    margin-bottom: 20px;
+    font-weight: 500;
+}
+
+.contactform .inputbox{
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.contactform .inputbox input, .contactform .inputbox textarea{
+    width: 100%;
+    border: 1px solid #555;
+    border-radius: 10px;
+    padding: 10px;
+    color: #111;
+    outline: none;
+    font-size: 16px;
+    font-weight: 300;
+    resize: none;
+}
+
+.contactform .inputbox .btn{
+    color: white;
+    width: 30%;
+    padding: 10px 20px;
+}
+
+.contactform .inputbox .btn:hover{
+    cursor: pointer;
+    background-color: rgb(255, 209, 125);
+}
+
+.contactus .title h2{
+    font-size: 2em;
+}
+
+.footer{
+    background-color: orange;
+    height: 70px;
+    display: block;
+    text-align: center;
+    padding: 10px 10px;
+}
+
+.footer p{
+    color: white;
+    margin: 0 0 6px;
+}
+
+.footer a{
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    margin: 0 8px;
+    line-height: 1;
+}
+
+.footer .fa-brands{
+    font-size: 18px;
+    line-height: 1;
+}
+
+
